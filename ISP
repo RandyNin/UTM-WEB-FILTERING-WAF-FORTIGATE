@@ -1,0 +1,37 @@
+### ISP ###
+
+ena
+conf t
+no ip domain-lookup
+hostname ISP
+
+int gig0/0
+ip add dhcp
+no shut
+exit
+
+int gig0/4
+ip add 20.6.60.2 255.255.255.252
+no shut
+exit
+
+int gig0/5
+ip add 30.6.60.2 255.255.255.252
+no shut
+exit
+
+access-list 10 permit 20.6.60.1 0.0.0.0
+access-list 10 permit 30.6.60.1 0.0.0.0
+
+ip nat inside source list 10 interface gig0/0 overload
+
+int gig0/0
+ip nat outside
+exit
+
+int ra gig0/4-5
+ip nat inside
+exit
+
+do wr
+
