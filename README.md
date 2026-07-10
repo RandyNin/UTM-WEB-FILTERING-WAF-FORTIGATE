@@ -5,6 +5,8 @@
 Randy Nin  |  Matrícula: 2025-0660
 
 ---
+[Documentación Tecnica Profesional FortiGate NGFW - Segmentación, Filtrado UTM, DoS y WAF (Randy Nin -- 2025-0660).pdf](Documentación%20Tecnica%20Profesional%20FortiGate%20NGFW%20-%20Segmentación%2C%20Filtrado%20UTM%2C%20DoS%20y%20WAF%20(Randy%20Nin%20--%202025-0660).pdf)
+---
 
 ## Índice
 
